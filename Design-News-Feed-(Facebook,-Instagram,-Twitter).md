@@ -7,3 +7,10 @@
   - <post_id, user_id> mapping table for news feed keeps it minimal, hydrate using microservices 
 - hot cache for most recent stuff
 - separate counters for likes
+
+- services
+  - fanout
+  - news feed
+- dbs
+  - user db, post db
+  - news feed cache
