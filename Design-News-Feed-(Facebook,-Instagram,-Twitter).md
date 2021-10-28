@@ -5,7 +5,7 @@
     - pros: saves compute, no hot key cons: slow
   - use a message queue with fanout workers to write to a news feed cache
   - <post_id, user_id> mapping table for news feed keeps it minimal, hydrate using microservices 
-- hot cache for most recent stuff
+- hot cache for most recent stuff, consistent hashing helps mitigate hot key problem 
 - separate counters for likes
 
 - services
