@@ -1,1 +1,6 @@
-a
+- fanout
+  - precomputed push model for most users (for most people you want their news feed already there cause it's fast)
+    - pros: fast, cons: wastes compute for inactive users, hot key for celebrities
+  - on-demand pull model for people with a lot of friends or celebrities (you don't want to push out to tons of people)
+    - pros: saves compute, no hot key cons: slow
+  - use a message queue with fanout workers to write to a news feed cache
