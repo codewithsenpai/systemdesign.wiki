@@ -1,3 +1,5 @@
+- generate the news feed asynchronously precomputed for every user
+
 - fanout
   - precomputed push model for most users (for most people you want their news feed already there cause it's fast)
     - pros: fast, cons: wastes compute for inactive users, hot key for celebrities
