@@ -4,6 +4,6 @@
 - eventual consistency ok?
   - if ok, what can we precompute async to shave latency?
   - we can also cache these precomputed feeds
-  - a cool pattern is to decouple sync from async, so have a relational database -> message queue (kafka) -> stream processors (moderation, enrichment, ranking) -> metadata 
+  - a cool pattern is to decouple sync from async, so have a relational database -> message queue (kafka) -> stream processors (moderation, enrichment, ranking, etc.) -> metadata 
 - is there a celebrity/hotkey problem?
   - if so, we have to be careful about pushing to precomputed feeds for all their followers, instead should just pull when needed
