@@ -1,0 +1,2 @@
+- read or write heavy?
+- eventual consistency ok?
