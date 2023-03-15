@@ -1,5 +1,6 @@
 - read or write heavy?
-  - if read heavy, focus on caching 
+  - if read heavy, focus on caching and read replicas
+  - if write heavy, focus on sharding
 - eventual consistency ok?
   - if ok, what can we precompute async to shave latency?
   - we can also cache these precomputed feeds
