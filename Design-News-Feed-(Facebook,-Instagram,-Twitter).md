@@ -1,4 +1,4 @@
-- generate the news feed asynchronously precomputed for every user: pubsub message queue -> cluster/workers (Spark cluster)
+- generate the news feed asynchronously precomputed for every user: pubsub message queue -> cluster/workers (Spark cluster) -> feed cache
 
 - fanout
   - precomputed push model for most users (for most people you want their news feed already there cause it's fast)
