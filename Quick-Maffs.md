@@ -1,1 +1,1 @@
-asdf
+86.4k seconds in a day => round to 100k
