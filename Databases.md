@@ -3,4 +3,6 @@
 * know about master-slave, master-master replication
 * know how to scale with read replicas
 * know sharding and how to determine keys and look them up
+  * user id number if we want a user to hit a particular same shard
+  * try to avoid querying the shards
 * scale reads with read replicas, scale writes with sharding
