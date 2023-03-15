@@ -1,0 +1,3 @@
+- realtime stream processing framework events Apache Storm/Heron
+- 1000 in 5 min
+- 1) volume of tweets, 2) time taken to generate tweets
