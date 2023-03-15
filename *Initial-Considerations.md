@@ -4,3 +4,5 @@
 - eventual consistency ok?
   - if ok, what can we precompute async to shave latency?
   - we can also cache these precomputed feeds
+- is there a celebrity/hotkey problem?
+  - if so, we have to be careful about pushing to precomputed feeds for all their followers, instead should just pull when needed
