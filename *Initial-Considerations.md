@@ -2,3 +2,4 @@
   - if read heavy, focus on caching 
 - eventual consistency ok?
   - if ok, what can we precompute async to shave latency?
+  - we can also cache these precomputed feeds
