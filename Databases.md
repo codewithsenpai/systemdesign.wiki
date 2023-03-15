@@ -5,4 +5,5 @@
 * know sharding and how to determine keys and look them up
   * user id number if we want a user to hit a particular same shard
   * try to avoid querying the shards
+  * try to avoid querying multiple shards and grouping them if possible (usually the bottleneck)
 * scale reads with read replicas, scale writes with sharding
