@@ -1,2 +1,3 @@
 - read or write heavy?
+  - if read heavy, focus on caching 
 - eventual consistency ok?
