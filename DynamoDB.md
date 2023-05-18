@@ -1,0 +1,1 @@
+https://medium.com/@zhaoyi0113/dynamodb-how-to-design-your-data-relationship-fit-into-one-table-part-1-99be52681338
