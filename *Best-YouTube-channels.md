@@ -1,3 +1,6 @@
-https://www.youtube.com/@jordanhasnolife5163 (fav)
+FAANG
+- https://www.youtube.com/@jordanhasnolife5163
+- https://www.youtube.com/@SDFC/videos
 
-https://www.youtube.com/@ArchitectureBytes (AWS)
+AWS
+- https://www.youtube.com/@ArchitectureBytes (AWS)
