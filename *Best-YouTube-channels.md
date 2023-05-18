@@ -3,4 +3,4 @@ FAANG
 - https://www.youtube.com/@SDFC/videos
 
 AWS
-- https://www.youtube.com/@ArchitectureBytes (AWS)
+- https://www.youtube.com/@ArchitectureBytes
