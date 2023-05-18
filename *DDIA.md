@@ -6,7 +6,7 @@ notes
 - https://danlebrero.com/2021/09/01/designing-data-intensive-applications-summary/
 - https://medium.com/the-definitive-notes/chapter-1-reliable-scalable-and-maintainable-applications-2bb1f600a8a0
 
-youtube
+videos
 - https://www.youtube.com/watch?v=16g_SqJUi7M&ab_channel=StorageSpace
 - https://www.youtube.com/watch?v=xeg3GRZ5rLo&ab_channel=hackbuddy
 - https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB
