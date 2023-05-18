@@ -1,8 +1,8 @@
 notes
 - https://elvischidera.com/2022-01-20-designing-data-intensive-applications
+- https://timilearning.com/posts/ddia/notes/
 - https://bjpcjp.github.io/2022/07/07/ddia-booknotes.html (whole summary)
 - https://github.com/keyvanakbary/learning-notes/blob/master/books/designing-data-intensive-applications.md
-- https://timilearning.com/posts/ddia/notes/
 - https://danlebrero.com/2021/09/01/designing-data-intensive-applications-summary/
 - https://medium.com/the-definitive-notes/chapter-1-reliable-scalable-and-maintainable-applications-2bb1f600a8a0
 
