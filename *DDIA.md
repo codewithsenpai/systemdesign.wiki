@@ -9,6 +9,7 @@ LSM-tree vs B-tree
 - https://www.youtube.com/watch?v=I6jB0nM9SKU&ab_channel=ByteByteGo
 - https://www.youtube.com/watch?v=wxcCHvQeZ-U&ab_channel=InfoQ
 - https://www.youtube.com/watch?v=4z7-SrDiBoU&ab_channel=EngineeringwithNisha
+- https://www.youtube.com/watch?v=oUNjDHYFES8&t=665s&ab_channel=GLTechTutorials
 
 general
 - https://www.youtube.com/watch?v=b1djvhyUJUk&t=4227s&ab_channel=SanDiegoMachineLearning
