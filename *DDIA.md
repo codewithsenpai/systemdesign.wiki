@@ -10,9 +10,10 @@ super important. know trade-offs for LSM-tree vs. B-tree and how they are built 
 LSM-tree vs B-tree
 - https://www.youtube.com/watch?v=I6jB0nM9SKU&ab_channel=ByteByteGo
 - https://www.youtube.com/watch?v=wxcCHvQeZ-U&ab_channel=InfoQ
+- https://www.youtube.com/watch?v=P2xtlLymqqI&t=309s&ab_channel=RachitJain
+- https://www.youtube.com/watch?v=CpCUZRQGkcs&ab_channel=RachitJain
 - https://www.youtube.com/watch?v=4z7-SrDiBoU&ab_channel=EngineeringwithNisha
 - https://www.youtube.com/watch?v=oUNjDHYFES8&t=665s&ab_channel=GLTechTutorials
-- https://www.youtube.com/watch?v=P2xtlLymqqI&t=309s&ab_channel=RachitJain
 
 general
 - https://www.youtube.com/watch?v=b1djvhyUJUk&t=4227s&ab_channel=SanDiegoMachineLearning
