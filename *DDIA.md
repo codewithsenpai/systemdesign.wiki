@@ -1,3 +1,7 @@
+## chapter 1
+## chapter 2
+## chapter 3
+
 notes
 - https://elvischidera.com/2022-01-20-designing-data-intensive-applications
 - https://timilearning.com/posts/ddia/notes/
@@ -10,3 +14,4 @@ videos
 - https://www.youtube.com/watch?v=16g_SqJUi7M&ab_channel=StorageSpace
 - https://www.youtube.com/watch?v=xeg3GRZ5rLo&ab_channel=hackbuddy
 - https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB
+- https://www.youtube.com/watch?v=4z7-SrDiBoU&ab_channel=EngineeringwithNisha
