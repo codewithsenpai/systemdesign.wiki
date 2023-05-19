@@ -8,8 +8,3 @@
   - try to avoid querying the shards
   - try to avoid querying multiple shards and grouping them if possible (usually the bottleneck)
 - scale reads with read replicas, scale writes with sharding
-
-LSM tree vs B tree
-- https://www.youtube.com/watch?v=I6jB0nM9SKU&ab_channel=ByteByteGo
-- https://www.youtube.com/watch?v=wxcCHvQeZ-U&ab_channel=InfoQ
-- https://www.youtube.com/watch?v=4z7-SrDiBoU&ab_channel=EngineeringwithNisha
