@@ -3,7 +3,7 @@ basic intro, no need for review
 ## chapter 2
 too many useless databases, no need for review
 ## chapter 3 - storage and retrieval
-super important. know trade-offs for LSM-tree vs. B-tree
+super important. know trade-offs for LSM-tree vs. B-tree; full-text search index
 
 LSM-tree vs B-tree
 - https://www.youtube.com/watch?v=I6jB0nM9SKU&ab_channel=ByteByteGo
@@ -18,6 +18,9 @@ general
 - https://www.youtube.com/watch?v=ciGAVER_erw&ab_channel=Jordanhasnolife
 - https://www.youtube.com/watch?v=QO7KTO-8RWM&t=202s&ab_channel=Jordanhasnolife
 - https://www.youtube.com/watch?v=I1wQsY-Nh_k&ab_channel=Jordanhasnolife
+
+## chapter 4
+seems like more useless data format stuff
 
 ---
 
