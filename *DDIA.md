@@ -10,6 +10,8 @@ LSM-tree vs B-tree
 - https://www.youtube.com/watch?v=wxcCHvQeZ-U&ab_channel=InfoQ
 - https://www.youtube.com/watch?v=4z7-SrDiBoU&ab_channel=EngineeringwithNisha
 
+---
+
 notes
 - https://elvischidera.com/2022-01-20-designing-data-intensive-applications
 - https://timilearning.com/posts/ddia/notes/
