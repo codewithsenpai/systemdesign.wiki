@@ -12,6 +12,9 @@ LSM-tree vs B-tree
 - https://www.youtube.com/watch?v=wxcCHvQeZ-U&ab_channel=InfoQ
 - https://www.youtube.com/watch?v=P2xtlLymqqI&t=309s&ab_channel=RachitJain
 - https://www.youtube.com/watch?v=CpCUZRQGkcs&ab_channel=RachitJain
+- https://www.youtube.com/watch?v=QO7KTO-8RWM&t=202s&ab_channel=Jordanhasnolife
+- https://www.youtube.com/watch?v=Z2OaqmxiH20&ab_channel=Jordanhasnolife
+
 - https://www.youtube.com/watch?v=4z7-SrDiBoU&ab_channel=EngineeringwithNisha
 - https://www.youtube.com/watch?v=oUNjDHYFES8&t=665s&ab_channel=GLTechTutorials
 
@@ -20,9 +23,7 @@ general
 - https://www.youtube.com/watch?v=Cv8IzmuSqYM&t=1691s&ab_channel=GeekcampSG
 - https://www.youtube.com/watch?v=Q6B4jrhhGdM&ab_channel=MsDeepSingh
 - https://www.youtube.com/watch?v=ciGAVER_erw&ab_channel=Jordanhasnolife
-- https://www.youtube.com/watch?v=QO7KTO-8RWM&t=202s&ab_channel=Jordanhasnolife
 - https://www.youtube.com/watch?v=I1wQsY-Nh_k&ab_channel=Jordanhasnolife
-- https://www.youtube.com/watch?v=Z2OaqmxiH20&ab_channel=Jordanhasnolife
 
 ## chapter 4
 seems like more useless data format stuff
