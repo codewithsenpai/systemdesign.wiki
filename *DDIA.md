@@ -2,7 +2,7 @@
 basic intro, no need for review
 ## chapter 2
 too many useless databases, no need for review
-## chapter 3
+## chapter 3 - storage and retrieval
 super important. know trade-offs for LSM-tree vs. B-tree
 
 LSM-tree vs B-tree
