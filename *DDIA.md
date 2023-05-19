@@ -1,9 +1,11 @@
 ## chapter 1
 basic intro, no need for review
+
 ## chapter 2
 too many useless databases, no need for review
+
 ## chapter 3 - storage and retrieval
-super important. know trade-offs for LSM-tree vs. B-tree; full-text search index
+super important. know trade-offs for LSM-tree vs. B-tree and how they are built and indexed; full-text search index
 
 LSM-tree vs B-tree
 - https://www.youtube.com/watch?v=I6jB0nM9SKU&ab_channel=ByteByteGo
