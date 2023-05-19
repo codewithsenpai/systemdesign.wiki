@@ -21,6 +21,7 @@ general
 - https://www.youtube.com/watch?v=ciGAVER_erw&ab_channel=Jordanhasnolife
 - https://www.youtube.com/watch?v=QO7KTO-8RWM&t=202s&ab_channel=Jordanhasnolife
 - https://www.youtube.com/watch?v=I1wQsY-Nh_k&ab_channel=Jordanhasnolife
+- https://www.youtube.com/watch?v=Z2OaqmxiH20&ab_channel=Jordanhasnolife
 
 ## chapter 4
 seems like more useless data format stuff
