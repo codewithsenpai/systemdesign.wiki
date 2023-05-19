@@ -1,6 +1,9 @@
 ## chapter 1
+basic intro, no need for review
 ## chapter 2
+too many useless databases, no need for review
 ## chapter 3
+super important
 
 notes
 - https://elvischidera.com/2022-01-20-designing-data-intensive-applications
