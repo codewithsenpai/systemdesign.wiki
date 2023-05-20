@@ -12,6 +12,7 @@ LSM-tree vs B-tree
 - https://www.youtube.com/watch?v=wxcCHvQeZ-U&ab_channel=InfoQ
 - https://www.youtube.com/watch?v=P2xtlLymqqI&t=309s&ab_channel=RachitJain
 - https://www.youtube.com/watch?v=CpCUZRQGkcs&ab_channel=RachitJain
+- https://www.youtube.com/watch?v=_5vrfuwhvlQ&ab_channel=GauravSen
 - https://www.youtube.com/watch?v=ciGAVER_erw&ab_channel=Jordanhasnolife
 - https://www.youtube.com/watch?v=QO7KTO-8RWM&t=202s&ab_channel=Jordanhasnolife
 - https://www.youtube.com/watch?v=I1wQsY-Nh_k&ab_channel=Jordanhasnolife
