@@ -3,6 +3,7 @@ summaries
 - https://www.youtube.com/watch?v=JqDAEH_2t6M&list=PLmp4AHm0u1g0Adn8HwWIe-G_xTn_jqOvf&ab_channel=SanDiegoMachineLearning
 - https://www.youtube.com/watch?v=EikTD6K8hiw&list=PLQ4gYCpyjA84mawlXOfodSEtRv3Jpb2F1&ab_channel=EngineeringwithNisha
 - https://www.youtube.com/watch?v=Q6B4jrhhGdM&ab_channel=MsDeepSingh
+- https://www.youtube.com/watch?v=9H_4hs1cd00&ab_channel=StorageSpace
 
 ## chapter 1
 basic intro, no need for review
