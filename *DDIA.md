@@ -34,6 +34,9 @@ general
 ## chapter 4
 seems like more useless data format stuff
 
+## chapter 5 - replication
+important. know single leader, multi-leader, and leaderless replication. when they are useful. and how to resolve write conflicts
+
 ---
 
 notes
