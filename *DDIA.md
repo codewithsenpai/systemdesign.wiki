@@ -1,3 +1,9 @@
+summaries
+- https://www.youtube.com/watch?v=PdtlXdse7pw&list=PL4KdJM8LzAMecwInbBK5GJ3Anz-ts75RQ&index=1&ab_channel=KunalCholera
+- https://www.youtube.com/watch?v=JqDAEH_2t6M&list=PLmp4AHm0u1g0Adn8HwWIe-G_xTn_jqOvf&ab_channel=SanDiegoMachineLearning
+- https://www.youtube.com/watch?v=EikTD6K8hiw&list=PLQ4gYCpyjA84mawlXOfodSEtRv3Jpb2F1&ab_channel=EngineeringwithNisha
+- https://www.youtube.com/watch?v=Q6B4jrhhGdM&ab_channel=MsDeepSingh
+
 ## chapter 1
 basic intro, no need for review
 
@@ -18,13 +24,11 @@ LSM-tree vs B-tree
 - https://www.youtube.com/watch?v=I1wQsY-Nh_k&ab_channel=Jordanhasnolife
 - https://www.youtube.com/watch?v=Z2OaqmxiH20&ab_channel=Jordanhasnolife
 
-- https://www.youtube.com/watch?v=4z7-SrDiBoU&ab_channel=EngineeringwithNisha
 - https://www.youtube.com/watch?v=oUNjDHYFES8&t=665s&ab_channel=GLTechTutorials
 
 general
-- https://www.youtube.com/watch?v=b1djvhyUJUk&t=4227s&ab_channel=SanDiegoMachineLearning
 - https://www.youtube.com/watch?v=Cv8IzmuSqYM&t=1691s&ab_channel=GeekcampSG
-- https://www.youtube.com/watch?v=Q6B4jrhhGdM&ab_channel=MsDeepSingh
+
 
 ## chapter 4
 seems like more useless data format stuff
