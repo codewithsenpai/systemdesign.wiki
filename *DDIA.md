@@ -30,12 +30,18 @@ LSM-tree vs B-tree
 general
 - https://www.youtube.com/watch?v=Cv8IzmuSqYM&t=1691s&ab_channel=GeekcampSG
 
+interview:
+- design key-value store
+- design kafka
 
 ## chapter 4
 seems like more useless data format stuff
 
 ## chapter 5 - replication
 important. know single leader, multi-leader, and leaderless replication. when they are useful. and how to resolve write conflicts
+
+interview:
+- design google docs
 
 ---
 
