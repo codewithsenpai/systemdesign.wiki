@@ -42,6 +42,7 @@ important. know single leader, multi-leader, and leaderless replication. when th
 
 - https://www.youtube.com/watch?v=kZZvGuIDKnw&ab_channel=RachitJain
 - https://www.youtube.com/watch?v=s77kf1jzGJ0&ab_channel=RachitJain
+- https://www.youtube.com/watch?v=mBUCF1WGI_I&t=273s&ab_channel=MartinKleppmann
 
 interview:
 - design google docs
