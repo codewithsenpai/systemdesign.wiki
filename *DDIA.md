@@ -41,6 +41,7 @@ seems like more useless data format stuff
 important. know single leader, multi-leader, and leaderless replication. when they are useful. and how to resolve write conflicts
 
 - https://www.youtube.com/watch?v=kZZvGuIDKnw&ab_channel=RachitJain
+- https://www.youtube.com/watch?v=s77kf1jzGJ0&ab_channel=RachitJain
 
 interview:
 - design google docs
