@@ -38,7 +38,7 @@ interview:
 seems like more useless data format stuff
 
 ## chapter 5 - replication
-important. know single leader, multi-leader, and leaderless replication. when they are useful. and how to resolve write conflicts
+important. know single leader, multi-leader, and leaderless replication. multi-leader can be circle, single, or all. know when they are useful and how to resolve write conflicts
 
 - https://www.youtube.com/watch?v=kZZvGuIDKnw&ab_channel=RachitJain
 - https://www.youtube.com/watch?v=s77kf1jzGJ0&ab_channel=RachitJain
