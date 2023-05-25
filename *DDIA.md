@@ -47,6 +47,9 @@ important. know single leader, multi-leader, and leaderless replication. when th
 interview:
 - design google docs
 
+## chapter 6 - partition
+seems important and confusing. need to review. hash indexes, range queries, primary vs secondary index, document partition, term partition, dynamic partition, request routing. understanding DynamoDB extremely well would touch on a lot of concepts 
+
 ---
 
 notes
