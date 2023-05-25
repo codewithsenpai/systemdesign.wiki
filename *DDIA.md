@@ -50,6 +50,13 @@ interview:
 ## chapter 6 - partition
 seems important and confusing. need to review. random hash keys, tradeoff range queries, hot spot, primary vs secondary index, document partition, term partition, dynamic partition, request routing. understanding DynamoDB extremely well would touch on a lot of concepts 
 
+## chapter 7 - transactions
+important. sequential, 2pc, SSI. skews, locks. 
+
+interview:
+- design booking system/ticketmaster
+- design multiplayer board game
+
 ---
 
 notes
